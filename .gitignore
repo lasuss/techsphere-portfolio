@@ -1,0 +1,13 @@
+# Original WordPress export / local data (do not publish)
+*.wpress
+techspherevn-space-20250419-190120-s9inp11q1r7w/
+database*.sql
+debug.log
+*.pdf
+
+# Local tooling
+.env
+.DS_Store
+node_modules/
+dist/
+build/
