@@ -3,71 +3,39 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="TechSphere — a technology community and editorial platform built for curious people." />
-    <title>TechSphere — Technology, made human</title>
+    <meta name="description" content="TechSphere — technology news, reviews and practical guides." />
+    <title>TechSphere — Tutorials &amp; Tips</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="noise"></div>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="TechSphere home"><span class="brand-mark">T</span> TechSphere</a>
-      <nav aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#features">What we built</a>
-        <a href="#stack">Stack</a>
-        <a class="nav-cta" href="https://github.com/lasuss/techsphere-portfolio" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+      <a class="logo" href="#top" aria-label="TechSphere home">TECHSPHERE</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#home">Homepage</a><a href="#trending">Trending</a><a href="#news">News</a><a href="#reviews">Reviews</a><a class="active" href="#tutorials">Tutorials &amp; Tips</a><a href="#community">Community &amp; Forum</a><a href="#contact">Contact</a>
       </nav>
+      <div class="header-actions"><button class="search-button" aria-label="Search">⌕</button><a class="login-button" href="#contact">Login/Join</a></div>
     </header>
 
     <main id="top">
-      <section class="hero shell">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="pulse"></span> A technology community project</p>
-          <h1>Technology,<br /><em>made human.</em></h1>
-          <p class="hero-lede">TechSphere turns a crowded tech landscape into useful stories, honest reviews, practical guides and a place to learn together.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#features">Explore the project <span>↓</span></a>
-            <a class="text-link" href="https://github.com/lasuss" target="_blank" rel="noreferrer">More from lasuss ↗</a>
+      <section id="tutorials" class="page-hero content-width"><h1>TUTORIALS &amp; TIPS</h1></section>
+
+      <section class="featured-section">
+        <div class="content-width"><h2 class="red-heading">HIGHLIGHTED POSTS</h2>
+          <div class="featured-grid">
+            <article class="featured-large"><img src="assets/ai-budget.webp" alt="AI tools and technology" /><div class="feature-caption"><p class="category">HOW-TO / AI</p><h3>Make technology work harder for your everyday life</h3><p>Practical ideas, clear steps and useful tools for curious people.</p></div></article>
+            <div class="side-posts"><article class="side-post"><img src="assets/tech-ai.webp" alt="Technology and artificial intelligence" /><h3>AI can be useful. Here is where to start.</h3><p>04/04/2025</p></article><article class="side-post"><img src="assets/device-review.jpg" alt="Device review" /><h3>The simple guide to choosing your next device</h3><p>01/04/2025</p></article></div>
           </div>
         </div>
-        <div class="hero-orbit" aria-hidden="true">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="planet"><span>TS</span></div>
-          <div class="orbit-label label-ai">AI &amp; future</div>
-          <div class="orbit-label label-review">Reviews</div>
-          <div class="orbit-label label-community">Community</div>
-        </div>
       </section>
 
-      <section class="ticker" aria-label="Topics">
-        <div class="ticker-track">AI <span>✦</span> REVIEWS <span>✦</span> HOW-TOs <span>✦</span> DEVICES <span>✦</span> COMMUNITY <span>✦</span> AI <span>✦</span> REVIEWS <span>✦</span> HOW-TOs <span>✦</span> DEVICES <span>✦</span> COMMUNITY <span>✦</span></div>
-      </section>
+      <section id="news" class="posts-section content-width"><div class="post-grid"><article class="post-card"><img src="assets/smart-home.webp" alt="Smart home technology" /><h3>Build a smarter home without making it complicated</h3><p>Guides &amp; Tips · 12/04/2025</p></article><article class="post-card"><img src="assets/coding.jpg" alt="Coding on a laptop" /><h3>Five small coding habits that save time</h3><p>Coding · 09/04/2025</p></article><article class="post-card"><img src="assets/community.webp" alt="Tech community" /><h3>Find your people in the TechSphere community</h3><p>Community · 06/04/2025</p></article><article class="post-card"><img src="assets/tech-ai.webp" alt="AI landscape" /><h3>What is changing in technology right now?</h3><p>Trending · 03/04/2025</p></article><article class="post-card"><img src="assets/device-review.jpg" alt="Tech device" /><h3>What to look for in a good product review</h3><p>Reviews · 01/04/2025</p></article><article class="post-card"><img src="assets/ai-budget.webp" alt="Using AI for a task" /><h3>Four friendly ways to use AI as a beginner</h3><p>AI · 28/03/2025</p></article></div><a class="yellow-button" href="#all-posts">See more <span>→</span></a></section>
 
-      <section id="about" class="intro shell section-pad">
-        <div class="section-kicker">01 / The idea</div>
-        <div class="intro-grid">
-          <h2>A calmer way to<br /><span>keep up with tech.</span></h2>
-          <div class="intro-text"><p>TechSphere was designed as a friendly editorial platform for young tech enthusiasts — a space where news is approachable, reviews are honest and curiosity is always welcome.</p><p class="muted">This portfolio edition preserves the project’s identity as a fast, focused static site that is easy to share, maintain and host.</p></div>
-        </div>
-      </section>
+      <section id="all-posts" class="all-posts"><div class="content-width"><div class="purple-line"></div><h2 class="red-heading">ALL POST</h2><div class="all-post-layout"><div><p class="eyebrow">TECHSPHERE / 2025</p><h2>Useful technology<br /><span>starts with a good question.</span></h2></div><p class="all-post-copy">Browse the latest stories, reviews and tutorials from a young technology community built around curiosity, clarity and sharing what works.</p></div></div></section>
 
-      <section id="features" class="features shell section-pad">
-        <div class="section-kicker">02 / What we built</div>
-        <div class="feature-grid">
-          <article class="feature-card feature-main"><span class="card-number">01</span><div><span class="icon">↗</span><h3>News &amp; trends</h3><p>Make fast-moving technology easier to understand, from AI breakthroughs to the devices shaping everyday life.</p></div><a href="#stack">Discover the thinking <span>→</span></a></article>
-          <article class="feature-card"><span class="card-number">02</span><span class="icon">◈</span><h3>Real-world reviews</h3><p>Help people choose better with clear, experience-led opinions on phones, laptops, apps and gear.</p></article>
-          <article class="feature-card"><span class="card-number">03</span><span class="icon">⌁</span><h3>Guides that help</h3><p>Turn complicated workflows into practical tutorials, troubleshooting steps and useful tech habits.</p></article>
-          <article class="feature-card feature-wide"><span class="card-number">04</span><div><span class="icon">◎</span><h3>A community layer</h3><p>Discussion areas for people to ask questions, share knowledge and learn from one another — the part that turns a publication into a living product.</p></div><span class="arrow-circle">↗</span></article>
-        </div>
-      </section>
-
-      <section id="stack" class="stack-section section-pad">
-        <div class="shell"><div class="section-kicker">03 / Under the hood</div><div class="stack-grid"><div><h2>Built to be <em>useful.</em></h2><p class="stack-lede">The original platform combines content publishing, community features and a flexible visual system. This GitHub-ready edition distils the public-facing experience into a lightweight static build.</p></div><div class="stack-list"><div><span>01</span><strong>Content</strong><p>WordPress · Elementor</p></div><div><span>02</span><strong>Community</strong><p>BuddyPress · bbPress</p></div><div><span>03</span><strong>Infrastructure</strong><p>MySQL · Docker · GitHub Pages</p></div></div></div></div>
-      </section>
-
-      <section class="closing shell section-pad"><div class="closing-card"><p class="eyebrow">Keep exploring</p><h2>Good technology<br /><em>leaves room for people.</em></h2><a class="button button-light" href="https://github.com/lasuss/techsphere-portfolio" target="_blank" rel="noreferrer">Open the repository ↗</a></div></section>
+      <section id="community" class="community-section"><div class="content-width community-grid"><div><p class="eyebrow">COMMUNITY &amp; FORUM</p><h2>Learn together.<br /><span>Build better.</span></h2></div><div><p>Ask questions, share discoveries and connect with people who are just as curious about technology as you are.</p><a class="black-button" href="#contact">Join the conversation <span>→</span></a></div></div></section>
     </main>
-    <footer class="site-footer shell"><span>© 2026 TechSphere</span><span>Built as a portfolio project</span><a href="#top">Back to top ↑</a></footer>
+
+    <footer id="contact" class="site-footer"><div class="content-width footer-grid"><div><a class="logo footer-logo" href="#top">TECHSPHERE</a><p>Technology, made approachable.</p></div><div><p class="eyebrow">Explore</p><a href="#news">News</a><a href="#reviews">Reviews</a><a href="#tutorials">Tutorials &amp; Tips</a></div><div><p class="eyebrow">Say hello</p><a href="https://github.com/lasuss" target="_blank" rel="noreferrer">github.com/lasuss ↗</a><a href="https://github.com/lasuss/techsphere-portfolio" target="_blank" rel="noreferrer">View source ↗</a></div></div><div class="content-width footer-bottom"><span>© 2026 TechSphere</span><span>Built with curiosity</span><a href="#top">Back to top ↑</a></div></footer>
     <script src="script.js"></script>
   </body>
 </html>

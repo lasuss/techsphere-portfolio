@@ -11,3 +11,6 @@ debug.log
 node_modules/
 dist/
 build/
+_figma-preview.html
+figma-preview*.png
+WEB CÔNG NGHỆ.svg
